@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Hub | Korea & Remote Opportunities 2026</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo-section">
+            <img src="images/logo.png" class="logo" alt="KDU Global Logo">
+            <div class="header-title">
+                <h1>Career Development Center</h1>
+                <p>Kyungdong University Global</p>
+            </div>
+        </div>
+        
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="internships.html">Internships</a>
+        </nav>
+    </div>
+</header>
+
+<div class="filters">
+    <button class="active" onclick="filter('all')">All</button>
+    <button onclick="filter('ai')">AI & Tech</button>
+    <button onclick="filter('business')">Business</button>
+    <button onclick="filter('hotel')">Hospitality</button>
+    <button onclick="filter('korea')">South Korea</button>
+    <button onclick="filter('remote')">Remote</button>
+</div>
+
+<div id="list">
+
+    <!-- Samsung AI Korea -->
+    <div class="internship-card ai korea">
+        <h3>Samsung Electronics AI Research Internship</h3>
+        <p>AI/ML, On-Device AI, Computer Vision — Suwon/Seoul</p>
+        <div class="tags">
+            <span class="tag ai">AI</span>
+            <span class="tag korea">Korea</span>
+            <span class="tag hard">Hard</span>
+            <span class="tag paid">Paid</span>
+        </div>
+        <p class="visa-info"><strong>Visa:</strong> E-7 / D-10 support</p>
+        <p class="duration"><strong>Duration:</strong> 3–6 months</p>
+        <a href="https://www.samsungcareers.com" target="_blank" class="apply-btn">Apply Now →</a>
+        <div class="deadline">Rolling / Best by April 2026</div>
+    </div>
+
+    <!-- LG CNS Global Internship Korea -->
+    <div class="internship-card ai korea">
+        <h3>LG CNS Global Internship (Foreigner)</h3>
+        <p>IT Consulting, AI, Digital Transformation — Seoul</p>
+        <div class="tags">
+            <span class="tag ai">AI</span>
+            <span class="tag korea">Korea</span>
+            <span class="tag medium">Medium</span>
+            <span class="tag paid">Paid</span>
+        </div>
+        <p class="visa-info"><strong>Visa:</strong> Support for international students</p>
+        <p class="duration"><strong>Duration:</strong> 3–6 months</p>
+        <a href="https://www.lgcns.com" target="_blank" class="apply-btn">Apply Now →</a>
+        <div class="deadline">Check site for 2026 openings</div>
+    </div>
+
+    <!-- Hyundai Motor Korea -->
+    <div class="internship-card business korea">
+        <h3>Hyundai Motor Global Internship</h3>
+        <p>Business Strategy, Mobility, R&D, Marketing — Seoul/Ulsan</p>
+        <div class="tags">
+            <span class="tag business">Business</span>
+            <span class="tag korea">Korea</span>
+            <span class="tag medium">Medium</span>
+            <span class="tag paid">Paid</span>
+        </div>
+        <p class="visa-info"><strong>Visa:</strong> Internship visa support</p>
+        <a href="https://talent.hyundai.com" target="_blank" class="apply-btn">Apply Now →</a>
+        <div class="deadline">Multiple rounds in 2026</div>
+    </div>
+
+    <!-- Lotte Group Winter Internship -->
+    <div class="internship-card hotel korea">
+        <h3>Lotte Group Winter Internship (Hotel & Affiliates)</h3>
+        <p>Hospitality, Marketing, Strategic Planning — Seoul, Busan, Jeju</p>
+        <div class="tags">
+            <span class="tag hotel">Hospitality</span>
+            <span class="tag korea">Korea</span>
+            <span class="tag medium">Medium</span>
+            <span class="tag stipend">Stipend</span>
+        </div>
+        <p class="visa-info"><strong>Visa:</strong> D-2 / D-10 friendly</p>
+        <p class="duration"><strong>Duration:</strong> 4–8 weeks (Winter 2026)</p>
+        <a href="https://recruit.lotte.co.kr" target="_blank" class="apply-btn">Apply Now →</a>
+        <div class="deadline">Often opens in Fall</div>
+    </div>
+
+    <!-- KITA Business -->
+    <div class="internship-card business korea">
+        <h3>KITA International Trade Internship</h3>
+        <p>Trade, Market Research, Business Development — Seoul</p>
+        <div class="tags">
+            <span class="tag business">Business</span>
+            <span class="tag korea">Korea</span>
+            <span class="tag medium">Medium</span>
+            <span class="tag paid">Paid + Stipend</span>
+        </div>
+        <p class="visa-info"><strong>Visa:</strong> D-10 friendly</p>
+        <a href="https://www.kita.net" target="_blank" class="apply-btn">Apply Now →</a>
+        <div class="deadline">Multiple intakes 2026</div>
+    </div>
+
+    <!-- Google Remote -->
+    <div class="internship-card ai remote">
+        <h3>Google Software Engineering / AI Internship</h3>
+        <p>AI/ML, Software Engineering (Remote options available)</p>
+        <div class="tags">
+            <span class="tag ai">AI</span>
+            <span class="tag remote">Remote</span>
+            <span class="tag hard">Hard</span>
+            <span class="tag paid">Highly Paid</span>
+        </div>
+        <p class="visa-info"><strong>Visa:</strong> Not required for remote</p>
+        <a href="https://careers.google.com/students/" target="_blank" class="apply-btn">Apply Now →</a>
+        <div class="deadline">Rolling — Apply early</div>
+    </div>
+
+    <!-- OpenAI / Tesla-style Remote AI (example) -->
+    <div class="internship-card ai remote">
+        <h3>Remote AI/ML Engineering Internship (Global Tech)</h3>
+        <p>Machine Learning, Generative AI — Fully Remote</p>
+        <div class="tags">
+            <span class="tag ai">AI</span>
+            <span class="tag remote">Remote</span>
+            <span class="tag hard">Hard</span>
+            <span class="tag paid">Paid</span>
+        </div>
+        <p class="visa-info"><strong>Visa:</strong> Not required</p>
+        <a href="https://openai.com/careers" target="_blank" class="apply-btn">Explore Similar →</a>
+        <div class="deadline">Rolling applications</div>
+    </div>
+
+    <!-- More can be added easily... -->
+
+</div>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div>
+            <h3>Career Development Center</h3>
+            <p>Kyungdong University Global</p>
+            <p>Supporting international students to achieve their career dreams in Korea and worldwide.</p>
+        </div>
+        
+        <div>
+            <h3>Contact Us</h3>
+            <p>Room 1205, Global Campus</p>
+            <p>Goseong-gun, Gangwon-do, South Korea</p>
+            <p>Email: kyungdonguniversityglobalcdc@gmail.com</p>
+        </div>
+        
+        <div>
+            <h3>Quick Links</h3>
+            <p><a href="internships.html" style="color:#aaa; text-decoration:none;">Internship Opportunities</a></p>
+            <p><a href="#" style="color:#aaa; text-decoration:none;">Upcoming Events</a></p>
+            <p><a href="#" style="color:#aaa; text-decoration:none;">Career Resources</a></p>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 KDU Global Career Development Center | Gangneung / Goseong Area Support</p>
+    </div>
+</footer>
+
+<script>
+function filter(category) {
+    const cards = document.querySelectorAll(".internship-card");
+    const buttons = document.querySelectorAll(".filters button");
+
+    buttons.forEach(btn => btn.classList.remove("active"));
+    event.currentTarget.classList.add("active");
+
+    cards.forEach(card => {
+        if (category === "all") {
+            card.style.display = "block";
+        } else {
+            card.style.display = card.classList.contains(category) ? "block" : "none";
+        }
+    });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    document.querySelector(".filters button").classList.add("active");
+});
+</script>
+
+</body>
+</html>
